@@ -16,5 +16,5 @@ Welcome team members of Team BAH_natomy!
   * Pizza
 
 ## Meeting Dates and Tech Talk Topics
-  2018-01-24 - Introductions 
-  2018-01-31 - Tech Talk from **Rachel Allen** on how data science and the medical field. 
+  * 2018-01-24 - Introductions 
+  * 2018-01-31 - Tech Talk from **Rachel Allen**: Data science and the medical field. Update on what the data looks like from Mike Hatfield

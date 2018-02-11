@@ -1,5 +1,7 @@
 Probably should do an overview of the challenges of image segmentation in medicine...
 
+Example of Elastic Deformation for Data Augmentation: https://www.kaggle.com/bguberfain/elastic-transform-for-data-augmentation 
+
 Semantic Segmentation 
 http://blog.qure.ai/notes/semantic-segmentation-deep-learning-review
 - "Assign each pixel in an object to an object class" and "delineates the boundaries of each object" 

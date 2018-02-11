@@ -4,7 +4,7 @@ http://blog.qure.ai/notes/semantic-segmentation-deep-learning-review
 [An overview of Image Segmentation methods](https://arxiv.org/pdf/1707.02051.pdf)
 - "partition the image into semantically meaningful parts, and to classify each part into one of the pre-determined classes. You can also achieve the same goal by classifying each pixel (rather than the entire image/segment)."
 - More on the definition of Semantic Segmentation vs. Image Segmentation vs. Object Detection: https://stackoverflow.com/questions/33947823/what-is-semantic-segmentation-compared-to-segmentation-and-scene-labeling
-~Maybe have a section on Data Augmentation here?~
+
 
 CNNs
 - But Pooling (taking inputs from a neighborhood of neurons) results in the loss of information on location, which is important for segmentation. 

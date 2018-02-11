@@ -28,5 +28,6 @@ In our problem we're just separating "nucleus" and "not nucleus"- are there othe
 - Capable of working on small training sets! 
 - localization: applicable to medical images, where a label is assigned to each pixel. 
 - Does the data augmentation itself- "contracting path to capture context and a symmetric expanding path"
+- It won this competition: http://www.celltrackingchallenge.net/
 
 

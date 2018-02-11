@@ -1,3 +1,5 @@
+Probably should do an overview of the challenges of image segmentation in medicine...
+
 Semantic Segmentation 
 http://blog.qure.ai/notes/semantic-segmentation-deep-learning-review
 - "Assign each pixel in an object to an object class" and "delineates the boundaries of each object" 
